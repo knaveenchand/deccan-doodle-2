@@ -1,0 +1,31 @@
+{
+  "short_name": "DeccanDoodle",
+  "name": "Deccan Doodle Caricature Kiosk",
+  "description": "Transform portrait photos into hilarious, hand-crafted caricature sketches and print instantly.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#ea580c",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "categories": ["utilities", "entertainment"]
+}

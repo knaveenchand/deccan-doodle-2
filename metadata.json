@@ -1,0 +1,6 @@
+{
+  "name": "Deccan Doodle",
+  "description": "Android-style photo caricature transformation application with live webcam capture, local printer status visualization, and Gemini AI backend.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
